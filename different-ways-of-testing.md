@@ -1,5 +1,4 @@
 Here’s a simple guide to port scanning on a Metasploitable virtual machine using popular tools:
-################################ PORT SCANNING ##############################################################
 ---
 
 ### **Prerequisites:**
